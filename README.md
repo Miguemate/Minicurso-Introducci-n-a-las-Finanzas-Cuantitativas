@@ -1,1 +1,1 @@
-# Minicurso-Introducci-n-a-las-Finanzas-Cuantitativas
+# Minicurso Introducción a las Finanzas Cuantitativas
