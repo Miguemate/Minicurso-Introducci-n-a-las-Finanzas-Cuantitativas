@@ -13,6 +13,12 @@ Arequipa, Perú · 13–16 de diciembre de 2026
 
 [**Abrir la página web del minicurso y las presentaciones interactivas**](https://miguemate.github.io/Minicurso-Introducci-n-a-las-Finanzas-Cuantitativas/)
 
+## ¡Síguenos en Instagram!
+
+Invito a todos los participantes a seguir el perfil del Bacharelado em Matemática del INFES/UFF en Instagram. Allí podrán descubrir contenidos de divulgación matemática, desafíos, actividades académicas y aplicaciones de la matemática. ¡Sigamos aprendiendo y compartiendo matemáticas!
+
+[**Seguir a @bachareladomatematicauffpadua en Instagram**](https://www.instagram.com/bachareladomatematicauffpadua/)
+
 ## Nota sobre los materiales
 
 A solicitud de los estudiantes que participaron en el minicurso, he decidido compartir las versiones originales de las presentaciones utilizadas durante las tres sesiones. Estos materiales todavía requieren revisión y pueden contener errores tipográficos, imprecisiones matemáticas o aspectos que necesiten una explicación más detallada. Como preparar una versión definitiva puede tomar algún tiempo, prefiero compartirlos ahora para que los participantes puedan continuar estudiando. Las versiones revisadas, corregidas y ampliadas se incorporarán posteriormente. Agradezco cualquier observación o sugerencia que contribuya a mejorar el material.
