@@ -33,7 +33,7 @@ A solicitud de los estudiantes que participaron en el minicurso, he decidido com
 
 Para utilizar las simulaciones y demás elementos interactivos, descarga cada archivo HTML desde GitHub y ábrelo en tu navegador. GitHub muestra el archivo, pero no ejecuta la presentación interactiva directamente.
 
-## Reconocimiento académico
+## Notas de clase y recursos de estudio
 
 Las notas de clase del profesor Yuri Fahham Saporito (FGV EMAp, Brasil) constituyen una de las principales bases de las notas de este minicurso. Se recomienda visitar su [página académica](https://www.yurisaporito.com/) y consultar la sección [Teaching](https://www.yurisaporito.com/teaching), curso [Stochastic Processes](https://www.yurisaporito.com/stochastic-processes), para profundizar en los fundamentos de procesos estocásticos. Los posibles errores de las diapositivas son responsabilidad del expositor.
 
