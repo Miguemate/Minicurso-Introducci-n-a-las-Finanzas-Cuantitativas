@@ -52,10 +52,6 @@ Las notas de clase del profesor Yuri Fahham Saporito (FGV EMAp, Brasil) constitu
 11. Blyth, S. (2013). *An Introduction to Quantitative Finance*. Oxford University Press.
 12. Cartea, Á., Jaimungal, S. y Penalva, J. (2015). *Algorithmic and High-Frequency Trading*. Cambridge University Press.
 
-### Referencia complementaria
-
-Saporito, Y. F. (2009). *Modelos de Volatilidade para o Mercado Financeiro*. Disertación de maestría, Universidade Federal do Rio de Janeiro.
-
 
 ## Cómo continuar estudiando
 
