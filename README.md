@@ -11,13 +11,15 @@ Arequipa, Perú · 13–16 de diciembre de 2026
 
 ## Material de las clases
 
-| Sesión | Tema |
-|---|---|
-| Día 1 | Fundamentos probabilísticos y martingalas |
-| Día 2 | Movimiento browniano y martingalas |
-| Día 3 | Del cálculo de Itô a Black–Scholes |
+| Sesión | Tema | Material original |
+|---|---|---|
+| Día 1 | Fundamentos probabilísticos y martingalas | [HTML](Minicurso_Dia_1_.html) |
+| Día 2 | Movimiento browniano y martingalas | [HTML](Minicurso_Dia_2.html) |
+| Día 3 | Del cálculo de Itô a Black–Scholes | [HTML](Minicurso_Dia3.html) |
 
-Los materiales corresponden a las versiones originales expuestas durante el minicurso y pueden contener errores tipográficos o imprecisiones. Las versiones revisadas se incorporarán posteriormente. Los archivos HTML interactivos están pendientes de carga.
+Los materiales corresponden a las versiones originales expuestas durante el minicurso y pueden contener errores tipográficos o imprecisiones. Las versiones revisadas se incorporarán posteriormente. 
+
+Para utilizar las simulaciones y demás elementos interactivos, descarga cada archivo HTML desde GitHub y ábrelo en tu navegador. GitHub muestra el archivo, pero no ejecuta la presentación interactiva directamente.
 
 ## Reconocimiento académico
 
